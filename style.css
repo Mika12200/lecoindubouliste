@@ -1,0 +1,93 @@
+/* Le Coin du Bouliste — feuille de style */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --terre:#c8a26b; --terre-clair:#f6efe3; --sable:#fbf8f2;
+  --acier:#2f3b48; --acier-fonce:#1f2832; --bleu:#1d5c8c;
+  --vert:#2f7d4f; --vert-bg:#eaf5ee; --rouge:#b3412e;
+  --texte:#1f2328; --muted:#5f6670; --bord:#e6dccb;
+  --radius:14px; --ombre:0 4px 18px rgba(31,40,50,.08);
+}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--sable);color:var(--texte);line-height:1.7;font-size:17px}
+a{color:var(--bleu)}
+img{max-width:100%;height:auto}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+
+/* En-tête */
+.header{background:var(--acier-fonce);color:#fff;position:sticky;top:0;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}
+.logo svg{flex:none}
+.nav{display:flex;gap:18px;flex-wrap:wrap}
+.nav a{color:#d9e1ea;text-decoration:none;font-size:.95rem}
+.nav a:hover{color:#fff;text-decoration:underline}
+
+/* Accueil */
+.hero{background:linear-gradient(135deg,var(--acier) 0%,var(--acier-fonce) 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin-bottom:14px}
+.hero p{font-size:1.1rem;color:#d9e1ea;max-width:640px}
+.hero .btn{margin-top:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin:28px 0 48px}
+.card{background:#fff;border:1px solid var(--bord);border-radius:var(--radius);padding:22px;box-shadow:var(--ombre);text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card .ico{font-size:1.8rem}
+.card h3{font-size:1.1rem;color:var(--acier-fonce)}
+.card p{color:var(--muted);font-size:.95rem}
+.card .lire{margin-top:auto;color:var(--bleu);font-weight:600;font-size:.95rem}
+.section-titre{font-size:1.5rem;margin-top:44px;color:var(--acier-fonce)}
+
+/* Articles */
+article{padding:36px 0 56px}
+.fil{font-size:.9rem;color:var(--muted);margin-bottom:14px}
+.fil a{color:var(--muted)}
+article h1{font-size:clamp(1.7rem,3.6vw,2.3rem);line-height:1.25;color:var(--acier-fonce);margin-bottom:10px}
+.meta{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+.chapo{font-size:1.12rem;background:var(--terre-clair);border-left:4px solid var(--terre);padding:16px 20px;border-radius:0 var(--radius) var(--radius) 0;margin-bottom:26px}
+article h2{font-size:1.45rem;color:var(--acier-fonce);margin:36px 0 12px}
+article h3{font-size:1.15rem;margin:24px 0 8px}
+article p{margin-bottom:14px}
+article ul,article ol{margin:0 0 16px 24px}
+article li{margin-bottom:6px}
+.sommaire{background:#fff;border:1px solid var(--bord);border-radius:var(--radius);padding:16px 22px;margin-bottom:26px}
+.sommaire strong{display:block;margin-bottom:6px}
+.sommaire ol{margin-bottom:0}
+
+table{width:100%;border-collapse:collapse;margin:10px 0 22px;background:#fff;border-radius:10px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 12px;border-bottom:1px solid var(--bord);text-align:left;vertical-align:top}
+th{background:var(--acier);color:#fff;font-weight:600}
+.table-wrap{overflow-x:auto}
+
+.astuce,.attention{border-radius:var(--radius);padding:16px 20px;margin:20px 0}
+.astuce{background:var(--vert-bg);border:1px solid #bfe0cb}
+.attention{background:#fdf0ec;border:1px solid #f0c6ba}
+.astuce strong:first-child,.attention strong:first-child{display:block;margin-bottom:4px}
+
+/* Encadré produit / boutique */
+.reco{background:#fff;border:1px solid var(--bord);border-radius:var(--radius);padding:20px 22px;margin:18px 0;box-shadow:var(--ombre)}
+.reco h3{margin-top:0}
+.reco .pour{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+.btn{display:inline-block;background:var(--terre);color:#1f2328;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:10px;border:0;cursor:pointer}
+.btn:hover{background:#b98f55}
+.btn-sec{background:var(--acier);color:#fff}
+.btn-sec:hover{background:var(--acier-fonce)}
+.liens-partenaires{font-size:.85rem;color:var(--muted);margin-top:8px}
+
+.faq details{background:#fff;border:1px solid var(--bord);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}
+.faq details p{margin:10px 0 0}
+
+.voir-aussi{background:var(--terre-clair);border-radius:var(--radius);padding:18px 22px;margin-top:36px}
+.voir-aussi ul{margin-bottom:0}
+
+/* Pied de page */
+.footer{background:var(--acier-fonce);color:#c4ced8;padding:32px 0;font-size:.9rem}
+.footer a{color:#e7edf3}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
+.disclaimer{max-width:760px}
+
+@media (max-width:600px){
+  body{font-size:16px}
+  .nav{gap:12px}
+  .hero{padding:44px 0 40px}
+}
